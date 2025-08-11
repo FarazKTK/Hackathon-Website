@@ -1,0 +1,103 @@
+body{
+    background-color: #e7ffe5;
+}
+.navbar-box{
+    display: flex;
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    inset: 0% 0% auto;
+    /* column-gap: 5rem;
+    row-gap: 5rem; */
+}
+.container{
+    background-color: #ebe212;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    padding: 8px;
+    border: 1px none black;
+    column-gap: 5rem;
+    row-gap: 5rem;
+}
+.nav-button{
+    grid-gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.nav-button a{
+    border: 1px solid black;
+    background-color: #2b300e;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #ebe212;
+    padding: .75rem 2rem;
+    line-height: 1;
+    text-decoration: none;
+}
+.nav{
+    align-items: center;
+    position: static;
+}
+.nav a{
+    color: #222;
+    text-decoration: none;
+    text-align: left;
+    margin-left: auto;
+    margin-right: auto;
+    display: inline-block;
+    padding: 0 .5rem;
+    font-weight: 500;
+    font-family: Roobert, sans-serif;
+    font-size: 15px;
+}
+/* Heading Section */
+.main-heading-box{
+    padding-top: 120px;
+}
+.text-box{
+    text-align: center;
+}
+.text-box h1{
+    color: #2b300e;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-family: Roobert, sans-serif;
+    font-size: 4.5em;
+    font-weight: 900;
+    line-height: 1;
+}
+.text-box p{
+    line-height: 1.1;
+    font-size: 1.25rem;
+    font-weight: 500;
+    font-family: Roobert, sans-serif;
+    line-height: 1.2;
+}
+.text-box a{
+    text-decoration: none;
+    color: #e7ffef;
+    margin-top: 1.25rem;
+    border-style: none;
+    border: 1px solid black;
+    background-color: #2b300e;
+    text-align: center;
+    border-radius: 8px;
+    padding: .75rem;
+    font-size: .875rem;
+    font-weight: 600;
+    font-family: Roobert, sans-serif;
+}
+.text-box .full-width{
+    width: 30%;
+    min-width: none;
+    display: inline-block;
+}
+
+/* Heading Section */
